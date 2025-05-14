@@ -8,7 +8,7 @@ A partir del registro físico de un incidente, al acceder a la página de creaci
 
 - **company_report_id**: El ID asignado por la empresa a la incidencia, es un campo obligatorio a llenar, pues permite seguir el accidente registrado. Puede haber más de una incidencia con este mismo ID, pues al crearla, en el sistema se guarda una por cada robot involucrado.
 
-- **robot_id**: El ID asignado a cada robot de la empresa, al querer asignar un robot a la incidencia, se despliega una lista de id de los robots que están actualmente guardados en el sistema, al seleccionar se guarda el id en la incidencia. Se puede asignar más de un ID, lo que creará una incidencia del sistema por cada robot.
+- **robot**: El nombre asignado a cada robot de la empresa, al querer asignar un robot a la incidencia, se despliega una lista de nombres de los robots que están actualmente guardados en el sistema, al seleccionar se guarda el nombre en la incidencia. Se puede asignar más de un nombre, lo que creará una incidencia del sistema por cada robot.
 
 - **incident_timestamp**: La fecha y hora en que ocurrió la incidencia y que se guardará en el sistema.
 
