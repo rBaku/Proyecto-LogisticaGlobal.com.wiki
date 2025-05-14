@@ -4,8 +4,8 @@ Páginas de la Wiki:
 
 - [Página inicial del sistema](Incidencias-de-robots)
 
-- [Manejo de incidencias](/Página-inicial)
+- [Manejo de incidencias](Página-inicial)
 
-- [Manejo de los robots en sistema](/Robots-de-la-empresa)
+- [Manejo de los robots en sistema](Robots-de-la-empresa)
 
-- [Vista de los técnicos a incidentes asignados a ellos](/Vista-de-técnicos)
+- [Vista de los técnicos a incidentes asignados a ellos](Vista-de-técnicos)
