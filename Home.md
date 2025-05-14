@@ -2,7 +2,7 @@ Esta el la wiki del proyecto de LogisticaGlobal.com, un sistema de registro de i
 
 Páginas de la Wiki:
 
-- [Página inicial del sistema](/Incidencias-de-robots)
+- [Página inicial del sistema](Incidencias-de-robots)
 
 - [Manejo de incidencias](/Página-inicial)
 
