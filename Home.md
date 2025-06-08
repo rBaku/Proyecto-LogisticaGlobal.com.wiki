@@ -9,3 +9,7 @@ Páginas de la Wiki:
 - [Manejo de los robots en sistema](Robots-de-la-empresa)
 
 - [Vista de los técnicos a incidentes asignados a ellos](Vista-de-técnicos)
+
+Video presentación Entrega 1 del Proyecto: https://youtu.be/0UcnRony0kU
+
+Diapositivas presentación Entrega 1 del Proyecto: https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Entrega1.pdf
