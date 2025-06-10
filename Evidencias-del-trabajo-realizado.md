@@ -1,6 +1,6 @@
 El codigo se subio a Github para coordinar el avance colaborativo del código, como se ve en la imagen.
 
-![github](../imagenes/github.PNG)
+![github](../../imagenes/github.PNG)
 
 Se manejan las ramas en base a Gitflow, con ramas main, develop y features.
 
