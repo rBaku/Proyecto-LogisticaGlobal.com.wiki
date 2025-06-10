@@ -1,6 +1,6 @@
 Esta es la wiki del proyecto de LogisticaGlobal.com, un sistema de registro de incidencias. Se detallan las distintas funciones creadas para el proyecto, estas pueden ser accedidas desde aquí y se actualizaran cuando se creen nuevas funciones.
 
-Páginas de la Wiki:
+Páginas sobre el funcionamiento del sistema:
 
 - [Página inicial del sistema](Página-inicial)
 
@@ -9,6 +9,12 @@ Páginas de la Wiki:
 - [Manejo de los robots en sistema](Robots-de-la-empresa)
 
 - [Vista de los técnicos a incidentes asignados a ellos](Vista-de-técnicos)
+
+Páginas de documentación, contexto del sistema y su desarrollo:
+
+- [Tecnologías](Tecnologias-usadas-en-el-proyecto)
+
+- [Pruebas](Pruebas-realizadas)
 
 Video presentación Entrega 1 del Proyecto: https://youtu.be/0UcnRony0kU
 
