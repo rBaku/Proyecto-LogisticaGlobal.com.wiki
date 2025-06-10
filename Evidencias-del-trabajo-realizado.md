@@ -1,6 +1,6 @@
 El codigo se subio a Github para coordinar el avance colaborativo del código, como se ve en la imagen.
 
-![github](https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/github.PNG)
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/github.PNG)" alt="github" width="400" height="300">
 
 Se manejan las ramas en base a Gitflow, con ramas main, develop y features.
 
