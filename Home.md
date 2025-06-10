@@ -14,7 +14,11 @@ Páginas de documentación, contexto del sistema y su desarrollo:
 
 - [Tecnologías](Tecnologias-usadas-en-el-proyecto)
 
+- [Supuestos y dependencias](Supuestos-y-Dependencias-del-sistema)
+
 - [Pruebas](Pruebas-realizadas)
+
+- [Evidencias del proceso](Evidencias-del-trabajo-realizado)
 
 Video presentación Entrega 1 del Proyecto: https://youtu.be/0UcnRony0kU
 
