@@ -7,3 +7,5 @@
 - *Frontend*: Para el frontend del sistema, se utilizo [React](https://es.react.dev/), un Framework útil para crear la interfaz del sistema web, utilizado para manejar las rutas de la interfaz del sistema, la creación y edición de las incidencias, el filtro y búsqueda de estas. Las pruebas a realizar es que funcionen correctamente las rutas del sistema web, que las interacciones del usuario sean correctas y que los formularios entreguen correctamente los datos al Backend.
 
 - *Testing*: Para realizar las pruebas del sistema, se utiliza [Mocha](https://mochajs.org/)/[Chai](https://www.chaijs.com/), una herramienta de pruebas de Javascript, en especial útil para probar Node.js. Estas herramientas son muy útiles para crear suites de pruebas y probar el código mientras se ejecuta.
+
+- *CI/CD*: [Jenkins](https://www.jenkins.io/) es una herramienta de automatización de tareas relacionadas a la construcción, testing y despliegue de Software. Esta herramienta se encarga de apoyar el proceso de CI/CD en el desarrollo de Software, apoyando a la eficiencia en los equipos de desarrollo de Software.
