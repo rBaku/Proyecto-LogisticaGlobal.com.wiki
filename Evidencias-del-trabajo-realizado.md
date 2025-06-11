@@ -32,4 +32,4 @@ Se integró junto a github distintas herramientas para el apoyo del equipo y la 
 
 4. **Jenkins**: Una herramienta de CI/CD utilizada para compilar y testear proyectos de Software, facilitando el versionamiento de un proyecto. [Jenkins](https://www.jenkins.io/) automatiza y apoya el despliegue de los proyectos en base a pipelines y pluggins. Se instalo Jenkins en la nube y se integro a Slack y Github para apoyar el desarrollo del equipo. En la siguiente imagen se puede observar un bot de Jenkins en Slack que informa cuando testea los pushs recientes en el repositorio.
 
-<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/jenkins.PNG" alt="Correo" width="250" height="200">
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/jenkins.PNG" alt="Correo" width="400" height="200">
