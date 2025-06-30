@@ -5,7 +5,7 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 - 12 pruebas de Frontend, realizando pruebas unitarias manuales con los botones, formularios y registros que están disponibles en el sistema. La documentación de la pruebas detalla una descripción de la prueba realizada, los pasos realizados en la prueba, el resultado esperado y el resultado obtenido. Se revisa componente por componente (render, estado, eventos) directamente en el navegador.
 
 <details>
-<summary>Pruebas de Backend</summary>
+<summary>**Pruebas de Backend**</summary>
 
 ## Herramientas utilizadas
 
