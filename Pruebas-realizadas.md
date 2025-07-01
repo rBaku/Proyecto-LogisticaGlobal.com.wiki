@@ -1,4 +1,4 @@
-#Pruebas de Entrega 1
+# Pruebas de Entrega 1
 
 La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
@@ -109,7 +109,7 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 </details>
 
-#Pruebas de Entrega 3
+# Pruebas de Entrega 3
 
 La documentación de las pruebas realizadas en Selenium para la entrega 3 son las siguientes:
 
