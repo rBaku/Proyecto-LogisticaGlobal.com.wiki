@@ -16,9 +16,9 @@
 
 - *CI/CD*: [Jenkins](https://www.jenkins.io/) es una herramienta de automatización de tareas relacionadas a la construcción, testing y despliegue de Software. Esta herramienta se encarga de apoyar el proceso de CI/CD en el desarrollo de Software, apoyando a la eficiencia en los equipos de desarrollo de Software. Integrado con Github y lo relacionado a Testing para automatizar las pruebas en algunas ramas.
 
-<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Stack/jenkins.jpg" alt="jenkins" width="600" height="300">
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Stack/jenkins.jpg" alt="jenkins" width="400" height="200">
 
-- *Selenium*: Herramienta de automatización utilizada para realizar testing en páginas web, apoyando a la eficiencia de las pruebas de Frontend y del funcionamiento de aplicaciones web, muestra cada acción realizada en la página (rellenado de texto, selección de botones, peticiones HTTP) y ejecuta las pruebas, mostrando si los resultados esperados fueron obtenidos correctamente. Fue utilizado para automatizar las pruebas ya creadas con mocha/chai.
+- *Selenium*: [Herramienta de automatización](https://www.selenium.dev/) utilizada para realizar testing en páginas web, apoyando a la eficiencia de las pruebas de Frontend y del funcionamiento de aplicaciones web, muestra cada acción realizada en la página (rellenado de texto, selección de botones, peticiones HTTP) y ejecuta las pruebas, mostrando si los resultados esperados fueron obtenidos correctamente. Fue utilizado para automatizar las pruebas ya creadas con mocha/chai.
 
 <img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Stack/selenium.png" alt="selenium" width="250" height="100">
 
