@@ -25,3 +25,5 @@ Páginas de documentación, contexto del sistema y su desarrollo:
 Video presentación Entrega 1 del Proyecto: https://youtu.be/0UcnRony0kU
 
 Diapositivas presentación Entrega 1 del Proyecto: https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Entrega1.pdf
+
+Video Presentación Entrega 2 del Proyecto (no hay documento, se muestra el funcionamiento del proyecto y Jenkins): https://www.youtube.com/watch?v=qXa1yXSrKuY
