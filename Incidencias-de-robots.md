@@ -1,6 +1,6 @@
 # Manejo de incidencias
 
-Una de las funcionalidades principales del sistema, si no es que la funcionalidad principal, es el manejo de incidencias de robots, esto basado en el proceso actual que sigue la empresa, manteniendo la creación y edición de incidencias de manera similar por cada empleado. El sistema maneja la creación de una o más incidencias, las distintas formas de edición de una incidencia dependiendo del estado actual de esta, la eliminación de una incidencia y una lista de incidencias o filtrado según cada uno de los atributos de una incidencia, como el estado actual o el ID.
+Una de las funcionalidades principales del sistema, si no es que la funcionalidad principal, es el manejo de incidencias de robots, esto basado en el proceso actual que sigue la empresa, manteniendo la creación y edición de incidencias de manera similar por cada empleado. El sistema maneja la creación de una o más incidencias, las distintas formas de edición de una incidencia dependiendo del estado actual de esta y del tipo de usuario, la eliminación de una incidencia y una lista de incidencias o filtrado según cada uno de los atributos de una incidencia, como el estado actual o el ID.
 
 ## Creación de una incidencia
 
@@ -32,8 +32,12 @@ A partir de la lista de incidencias, se puede acceder a la información de cada 
 
 ## Edición de una incidencia
 
-En distintas etapas del proceso que siguen las incidencias de la empresa, se requiere editarlas, aunque solo unos pocos campos. Cada empleado de la empresa puede acceder a las incidencias, pero según el estado actual de estas, un supervisor o un técnico tiene la capacidad de actualizar su información y cambiar el estado actual de la incidencia. Actualmente, el sistema permite que un supervisor edite las incidencias cuando han sido creadas, para asignar los técnicos y calificar la gravedad actual del accidente, en una escala de 1 a 10. Además, permite que los técnicos, posterior a revisar los robots involucrados, cambien el estado actual de la incidencia y agreguen los comentarios de la revisión.
+En distintas etapas del proceso que siguen las incidencias de la empresa, se requiere editarlas, aunque solo unos pocos campos. Cada empleado de la empresa puede acceder a las incidencias, pero según el estado actual de estas, un supervisor o un técnico tiene la capacidad de actualizar su información y cambiar el estado actual de la incidencia. El sistema permite que un supervisor edite las incidencias cuando han sido creadas, para asignar los técnicos y calificar la gravedad actual del accidente, en una escala de 1 a 10. Además, permite que los técnicos, posterior a revisar los robots involucrados, cambien el estado actual de la incidencia, la gravedad, tipo, ubicación y causa del accidente; y agreguen los comentarios de la revisión.
+
+El sistema considera el caso en que se realice un cambio de los técnicos asignados, modificando en consecuencia, la incidencia y la información que pueden ver tanto los antiguos técnicos (ya no verán la incidencia como asignada), como los nuevos técnicos asignados (podrán ver que la incidencia ha sido asignada a sus ID).
+
+Para finalizar, también se permite modificar la incidencia cuando esta ya se considere resuelta por parte del técnico, agregando el ID del técnico que la ha resuelto y la fecha en que se considero resuelta. Además, permite que el supervisor de la fábrica firme la finalización de la incidencia, considerándola completamente resuelta, guardando el ID del supervisor y el momento en que la firmo. Cada modificación realizada en la incidencia se guarda en un historial, guardando el ID de la incidencia, el status actual de esta, los cambios realizados y quien los ha hecho.
 
 ## Eliminación de una incidencia
 
-El sistema permite la eliminación de los incidentes desde la vista de la lista de estos, esto permite que si ha habido un error al crear la incidencia, o si se creo más de un registro para un mismo accidente, se elimine sin problema del sistema, aunque se debe manejar con cuidado, debido a que no es recuperable una vez eliminado.
+El sistema permite la eliminación de los incidentes desde la vista de la lista de estos, esto permite que si ha habido un error al crear la incidencia, o si se creo más de un registro para un mismo accidente, se elimine sin problema del sistema, aunque se debe manejar con cuidado, debido a que no es recuperable una vez eliminado. Solo se permite eliminar una incidencia a las cuentas del tipo **admin** o **supervisor**.
