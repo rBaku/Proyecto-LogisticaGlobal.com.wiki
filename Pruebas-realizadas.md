@@ -1,3 +1,5 @@
+#Pruebas de Entrega 1
+
 La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 - 35 pruebas de Backend, realizando pruebas de integración, pruebas de peticiones HTTP de GET, POST, PUT y DELETE de las distintas APIs que se tiene en el sistema (robots, incidentes y técnicos). Cada prueba tiene una descripción de la petición HTTP realizada, los datos de entrada, el resultado esperado y el resultado obtenido. Se comprueba tanto la respuesta HTTP, como los cambios realizados en la base de datos PostgreSQL.
@@ -50,7 +52,7 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 | `POST` / gravedad inválida < 1 | gravity:-2 | **400 Bad Request** | **400 Bad Request** |
 | `POST` / gravedad inválida > 10 | gravity:11 | **400 Bad Request** | **400 Bad Request** |
 | `POST` / gravedad inválida (no numérico) | gravity:'alto' | **400 Bad Request** | **400 Bad Request** |
-| `PUT` /:id debería actualizar un incidente existente | PUT /api/incidentes/{uuid} { status:'Resuelto', gravity:3 } | 200 OK + cambios | 200 OK |
+| `PUT` /:id debería actualizar un incidente existente | PUT /api/incidentes/{uuid} { status:'Resuelto', gravity:3 } | **200 OK** + cambios | **200 OK** |
 | `PUT` /:id debería devolver 404 si no existe | PUT /api/incidentes/{uuid_fake} … | **404 Página No encontrada** | **404 Página No encontrada** |
 | `DELETE` /:id debería eliminar el incidente si existe | DELETE /api/incidentes/{uuid} | **200/204**, GET posterior → **404** | **204 Sin contenido** + verificación ok |
 | `DELETE` /:id debería devolver 404 si no existe | DELETE /api/incidentes/{uuid_fake} | **404 Página No encontrada**| **404 Página No encontrada**|
@@ -60,7 +62,7 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 | Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
 | --- | :---: | --- | --- |
-| `GET` / debería devolver lista de técnicos | GET /api/tecnicos | 200 OK, array ⊇ TECH-TestGet1 | **200 OK** |
+| `GET` / debería devolver lista de técnicos | GET /api/tecnicos | **200 OK**, array ⊇ TECH-TestGet1 | **200 OK** |
 | `GET` /:id debería devolver el técnico solicitado | GET /api/tecnicos/TECH-TestGet1 | **200 OK**, objeto con id, full_name | **200 OK** |
 | `GET` /:id debería devolver 404 si no existe | GET /api/tecnicos/NO-EXISTE | **404 Página No encontrada** | **404 Página No encontrada** |
 | `POST` / debería crear un nuevo técnico | POST { id:'TECH-Create', full_name:'Técnico Nuevo' } | **201 Created** + body | **201 Created** |
@@ -92,21 +94,22 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 | Caso de prueba | Entrada / Acción (pasos) | Resultado esperado | Resultado obtenido |
 | --- | :---: | --- | --- |
-| Registro de Incidente – datos válidos | 1.Desde Landing pulsa “Registrar Incidente”. 2.Completa todos los campos del formulario:  • Robot ID: RBT-UI-01  • Gravedad: 5  • Ubicación: “Bodega 2” … 3.Pulsa Guardar. | -Snackbar verde “Incidente creado con éxito”. -Redirección a “/incidentes”. -El nuevo incidente aparece en la tabla con mismo company_report_id. | **OK** |
-| Registro de Incidente – campo obligatorio vacío | Repite Caso 1, pero deja location en blanco. | Se bloquea el envío. -Aparece helper-text en rojo “Ubicación requerida”. -Botón Guardar sigue deshabilitado. | **OK** |
-| Lista de Incidentes – filtrado por texto | En “/incidentes” escribe RBT-UI-01 en el cuadro de búsqueda global. | La tabla muestra solo las filas cuyo robot_id contiene RBT-UI-01. | **OK** |
-| Edición de Incidente (Supervisor) | 1.En la fila del incidente creado abre menú … → Editar. 2.Cambia status a En progreso, gravity a 4. 3.Pulsa Guardar. | -Modal se cierra. -Snackbar verde “Actualizado”. -La fila refleja En progreso y gravedad 4.| **OK** |
-| Eliminación de Incidente | En la misma fila menú … → Eliminar → confirmar. | -Snackbar Naranja “Incidente Eliminado”. -La fila desaparece de la tabla.| **OK** |
-| Registro de Robot – datos válidos | 1.Navega a “Estado de Robots”. 2.Pulsa Registrar robot. 3.Completa id: RBT-NEW, name: Robot Nuevo, ¿Esta operativo?: ✓. 4.Guardar.| -Snackbar “Robot creado”. -Tabla de robots incluye RBT-NEW con icono verde.| **OK** |
-| Registro de Robot – ID duplicado | Repite Caso 6 con el mismo id: RBT-NEW. | -Snackbar/error rojo “ID duplicado (409)”. -El Dialog permanece abierto para corregir. | -Snackbar/error rojo “Conflict”. -El Dialog permanece abierto para corregir.|
-| Vista Técnico – sólo sus incidentes | 1.Simula login como Tecnico. 2.Abre “Mis Incidentes”. | Tabla muestra exclusivamente incidentes no resueltos| Tabla muestra todos los incidentes.|
-| Actualización por Técnico | En “Ver incidentes”: 1.Selecciona un incidente → Actualizar. 2.Cambia status a En revisión y escribe comentario. 3.Guardar. | -Modal cierra. -Snackbar verde. -Fila refleja nuevo status; columna comentario actualizada. | **OK** |
-| Restricción de permisos | Estando como Tecnico, intenta Eliminar un incidente desde menú …. | Opción “Eliminar” no está visible o devuelve Snackbar rojo “Acceso denegado”.| **OK** (Opcion no visible)|
-| UI / Responsive (tablet) | Reduce viewport a 768 px, visita “/robots-estado”. | -Tabla pasa a scroll horizontal o columnas colapsan sin desbordes. -Botón FAB “Registrar robot” sigue visible.| **OK** |
-| Traza completa (flujo E2E manual) | 1.Supervisor crea incidente (Caso 1). 2.Supervisor asigna técnico TECH-alph(Editar). 3.TECH-alpha cambia status a Resuelto (Caso 9). 4.Supervisor filtra por Resuelto y cierra incidente (Editar → Cerrado). | -Cada transición muestra Snackbar éxito. -Historial/bitácora (si existe) registra los cambios de estado con timestamp y usuario.| **OK** |
+| `Registro de Incidente` – datos válidos | 1.Desde Landing pulsa “Registrar Incidente”. 2.Completa todos los campos del formulario:  • Robot ID: RBT-UI-01  • Gravedad: 5  • Ubicación: “Bodega 2” … 3.Pulsa Guardar. | -Snackbar verde “Incidente creado con éxito”. -Redirección a “/incidentes”. -El nuevo incidente aparece en la tabla con mismo company_report_id. | **OK** |
+| `Registro de Incidente` – campo obligatorio vacío | Repite Caso 1, pero deja location en blanco. | Se bloquea el envío. -Aparece helper-text en rojo “Ubicación requerida”. -Botón Guardar sigue deshabilitado. | **OK** |
+| `Lista de Incidentes` – filtrado por texto | En “/incidentes” escribe RBT-UI-01 en el cuadro de búsqueda global. | La tabla muestra solo las filas cuyo robot_id contiene RBT-UI-01. | **OK** |
+| `Edición de Incidente` (Supervisor) | 1.En la fila del incidente creado abre menú … → Editar. 2.Cambia status a En progreso, gravity a 4. 3.Pulsa Guardar. | -Modal se cierra. -Snackbar verde “Actualizado”. -La fila refleja En progreso y gravedad 4.| **OK** |
+| `Eliminación de Incidente` | En la misma fila menú … → Eliminar → confirmar. | -Snackbar Naranja “Incidente Eliminado”. -La fila desaparece de la tabla.| **OK** |
+| `Registro de Robot` – datos válidos | 1.Navega a “Estado de Robots”. 2.Pulsa Registrar robot. 3.Completa id: RBT-NEW, name: Robot Nuevo, ¿Esta operativo?: ✓. 4.Guardar.| -Snackbar “Robot creado”. -Tabla de robots incluye RBT-NEW con icono verde.| **OK** |
+| `Registro de Robot` – ID duplicado | Repite Caso 6 con el mismo id: RBT-NEW. | -Snackbar/error rojo “ID duplicado (409)”. -El Dialog permanece abierto para corregir. | -Snackbar/error rojo “Conflict”. -El Dialog permanece abierto para corregir.|
+| `Vista Técnico` – sólo sus incidentes | 1.Simula login como Tecnico. 2.Abre “Mis Incidentes”. | Tabla muestra exclusivamente incidentes no resueltos| Tabla muestra todos los incidentes.|
+| `Actualización por Técnico` | En “Ver incidentes”: 1.Selecciona un incidente → Actualizar. 2.Cambia status a En revisión y escribe comentario. 3.Guardar. | -Modal cierra. -Snackbar verde. -Fila refleja nuevo status; columna comentario actualizada. | **OK** |
+| `Restricción de permisos` | Estando como Tecnico, intenta Eliminar un incidente desde menú …. | Opción “Eliminar” no está visible o devuelve Snackbar rojo “Acceso denegado”.| **OK** (Opcion no visible)|
+| `UI / Responsive` (tablet) | Reduce viewport a 768 px, visita “/robots-estado”. | -Tabla pasa a scroll horizontal o columnas colapsan sin desbordes. -Botón FAB “Registrar robot” sigue visible.| **OK** |
+| `Traza completa` (flujo E2E manual) | 1.Supervisor crea incidente (Caso 1). 2.Supervisor asigna técnico TECH-alph(Editar). 3.TECH-alpha cambia status a Resuelto (Caso 9). 4.Supervisor filtra por Resuelto y cierra incidente (Editar → Cerrado). | -Cada transición muestra Snackbar éxito. -Historial/bitácora (si existe) registra los cambios de estado con timestamp y usuario.| **OK** |
 
 </details>
 
+#Pruebas de Entrega 3
 
 La documentación de las pruebas realizadas en Selenium para la entrega 3 son las siguientes:
 
