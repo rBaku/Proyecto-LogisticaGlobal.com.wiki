@@ -4,7 +4,7 @@ En la empresa se utilizan actualmente una gran variedad de robots para manejar e
 
 ## Lista de robots
 
-Al ingresar a la página, se mostrará una lista de los robots guardados actualmente del sistema, cada uno tiene una ID distinta y se muestra información como el ID, nombre y el estado. A partir de esta página, se puede ingresar un nuevo robot al sistema y eliminar un robot.
+Al ingresar a la página, se mostrará una lista de los robots guardados actualmente del sistema, cada uno tiene una ID distinta y se muestra información como el ID, nombre, el estado y los incidentes relacionados al robot que están pendientes. A partir de esta página, se puede ingresar un nuevo robot al sistema y eliminar un robot.
 
 ## Ingreso de un nuevo robot
 
@@ -14,12 +14,12 @@ Al intentar ingresar un nuevo robot al sistema, se abrirá un modal donde se sol
 
 - **name**: Nombre del robot de la empresa, también se agrega información sobre su área de trabajo.
 
-- **is_operational**: Estado operacional actual del robot, puede ser "Operativo" o "No Operativo".
+- **state**: Estado operacional actual del robot, puede ser "Operativo", "Fuera de servicio" o "En reparación".
 
 ## Eliminación de un robot guardado
 
-El sistema permite eliminar el registro de un robot en el sistema, esto se puede realizar en los botones junto con cada robot mostrado en la lista, puede ser útil en caso de que la empresa deseche un robot o que ya no este operativo definitivamente. Se debe manejar con cuidado, debido a que eliminar el registro del robot es permanente.
+El sistema permite eliminar el registro de un robot en el sistema, esto se puede realizar en los botones junto con cada robot mostrado en la lista, puede ser útil en caso de que la empresa deseche un robot o que ya no este operativo definitivamente. Se debe manejar con cuidado, debido a que eliminar el registro del robot es permanente, por lo que solo lo puede realizar un usuario tipo **admin**
 
 ## Actualización de estado de un robot
 
-Es importante actualizar el estado de cada robot, pues permite mantener un registro de la situación actual de la empresa y sus robots, esta actualización es realizada por los técnicos cuando se realiza la revisión técnica de una incidencia.
+Es importante actualizar el estado de cada robot, pues permite mantener un registro de la situación actual de la empresa y sus robots, esta actualización es realizada por los técnicos cuando se realiza la revisión técnica de una incidencia, aunque también lo pueden realizar usuarios **admin**
