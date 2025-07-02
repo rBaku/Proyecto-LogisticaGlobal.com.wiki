@@ -38,7 +38,7 @@ Se integró junto a github distintas herramientas para el apoyo del equipo y la 
 
 <img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/evidenciaAuto/jenkinsbranch.PNG" alt="jenkinsbranch" width="500" height="300">
 
-<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/evidenciaAuto/jenkinsbuild1.PNG" alt="jenkinsbuild1" width="400" height="200">
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/evidenciaAuto/jenkinsbuild1.PNG" alt="jenkinsbuild1" width="500" height="250">
 
 <img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/evidenciaAuto/jenkinsbuild2.PNG" alt="jenkinsbuild2" width="400" height="200">
 
