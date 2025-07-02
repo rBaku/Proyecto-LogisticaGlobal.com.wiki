@@ -113,6 +113,16 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 Hay nuevas pruebas unitarias, las cuales son las siguientes:
 
+## Pruebas de robots
+
+Hay cambios en la suite, pero se eliminan los casos (**POST**) en que faltan `name` o `ID` y se compila en la prueba de que *falte un campo obligatorio*. Por otro lado, se separa el caso (**PUT**) en que se *actualiza un robot existente* a pruebas de actualizar `name` y `estado`; y un caso que falla si *estado entregado no es valido*
+
+| Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
+| --- | :---: | --- | --- |
+| `POST` debería fallar si faltan campos obligatorios | POST /api/robots | **400 Bad Request** | **400 Bad Request**|
+| `PUT` /:id debería actualizar un robot (name y state) | PUT /api/incidentes/${incidenteId} | **200** nombre nuevo es *Bot Actualizado* y estado nuevo es *Mantenimiento* | **200** *nombre="Bot actualizado" y estado=¨Mantenimiento¨* |
+| `PUT` /:id debería fallar si el estado no es string válido | PUT /api/incidentes/${incidenteId} | **400 Bad Request** | **400 Bad Request** |
+
 ## Pruebas de incidentes
 
 | Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
