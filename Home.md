@@ -1,26 +1,32 @@
 Esta es la wiki del proyecto de LogisticaGlobal.com, un sistema de registro de incidencias. Se detallan las distintas funciones creadas para el proyecto, estas pueden ser accedidas desde aquí y se actualizaran cuando se creen nuevas funciones.
 
-Páginas sobre el funcionamiento del sistema:
+## Páginas sobre el funcionamiento del sistema:
 
-- [Página inicial del sistema](Página-inicial)
+- [Página inicial del sistema](Página-inicial) *(actualizado en entrega 3 con nuevas redirecciones)*
 
-- [Manejo de incidencias](Incidencias-de-robots)
+- [Manejo de incidencias](Incidencias-de-robots) *(pequeñas modificaciones en base de datos)*
 
 - [Manejo de los robots en sistema](Robots-de-la-empresa)
 
 - [Vista de los técnicos a incidentes asignados a ellos](Vista-de-técnicos)
 
-- [Login y Usuarios](Sistema-de-Usuarios-y-Login)
+- [Login y Usuarios](Sistema-de-Usuarios-y-Login) *(nuevo tipo de usuario)*
 
-Páginas de documentación, contexto del sistema y su desarrollo:
+- [Reporte Supervisor](Reporte-de-incidentes) *(Nuevo en Entrega 3)*
 
-- [Tecnologías](Tecnologias-usadas-en-el-proyecto)
+## Páginas de documentación, contexto del sistema y su desarrollo:
 
-- [Supuestos y dependencias](Supuestos-y-Dependencias-del-sistema)
+- [Tecnologías](Tecnologias-usadas-en-el-proyecto) *(Actualizado con nuevas tecnologías)*
 
-- [Pruebas](Pruebas-realizadas)
+- [Supuestos y dependencias](Supuestos-y-Dependencias-del-sistema) *(Actualización en entrega 3)*
 
-- [Evidencias del proceso](Evidencias-del-trabajo-realizado)
+- [Pruebas](Pruebas-realizadas) *(Actualizado con nuevas pruebas)*
+
+- [Evidencias del proceso](Evidencias-del-trabajo-realizado) 
+
+- [RNF del sistema](Requisitos-no-funcionales) *(Nuevo en Entrega 3)*
+
+## Videos y presentaciones de las entregas del proyecto
 
 Video presentación Entrega 1 del Proyecto: https://youtu.be/0UcnRony0kU
 
