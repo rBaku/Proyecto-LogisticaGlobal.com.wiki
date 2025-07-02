@@ -1,6 +1,6 @@
 Debido a que el sistema requiere diferenciar entre técnicos y supervisores de la empresa, pues tienen distintas responsabilidades y deben realizar distintas acciones en el sistema, se ha implementado un sistema de login previo a la página inicial del sistema, sus características son las siguientes:
 
-- Hay 3 tipos de cuentas en el sistema, **admin**, **supervisor** y **técnico**.
+- Hay 4 tipos de cuentas en el sistema, **admin**, **supervisor**, **jefe de turno** y **técnico**.
 
 - Se permite crear una nueva cuenta, los datos de cada usuario son un *nombre de usuario*, *email*, *contraseña*, *rol* y *nombre completo*. Cada cuenta tiene un **nombre de usuario** y **correo** único, a la hora de crear la cuenta, el sistema notifica si ya le pertenecen a otra cuenta. Para crear, editar y eliminar una cuenta, se debe tener una cuenta del tipo **admin**, pues solo este tipo de usuario puede acceder a la página para administrar usuarios.
 
