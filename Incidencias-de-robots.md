@@ -28,7 +28,29 @@ Desde la página inicial del sistema, también se puede acceder a la lista de la
 
 ## Detalles de una incidencia
 
-A partir de la lista de incidencias, se puede acceder a la información de cada incidencia mostrada, lo que abrirá un modal que despliega toda la información asociada a la incidencia actual.
+A partir de la lista de incidencias, se puede acceder a la información de cada incidencia mostrada, lo que abrirá un modal que despliega toda la información asociada a la incidencia actual. Esta considera los siguientes detalles:
+
+* ID Reporte Empresa
+* ID robot
+* Fecha/Hora Incidente
+* Ubicación del incidente
+* Tipo del robot
+* Estado actual
+* Gravedad
+* Lista de Técnicos asignados
+
+Luego de la edición posterior de técnicos, revisión de jefe de turno y supervisor:
+* Causa Inicial
+* Comentario del Técnico
+* Quien lo creo
+* Quien lo ha actualizado
+* Quien lo ha firmado la incidencia
+* Cuando se firmo la incidencia
+* Quien finalizo la incidencia
+* La fecha en que se finalizo la incidencia
+* La fecha de creación de la incidencia
+* Fecha de la última actualización
+* Historial de cambios del incidente
 
 ## Edición de una incidencia
 
