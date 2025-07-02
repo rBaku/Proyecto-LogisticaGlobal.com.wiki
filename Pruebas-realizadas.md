@@ -111,6 +111,16 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 # Pruebas de Entrega 3
 
+Hay nuevas pruebas unitarias, las cuales son las siguientes:
+
+## Pruebas de incidentes
+
+| Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
+| --- | :---: | --- | --- |
+| `PUT` /:id debería asignar updated_by y updated_at al actualizar | PUT /api/incidentes/${incidenteId} | **200** *status* es *En revisión*, *update_at* es un string y *updated_by* es el usuario con **ID=9992** | **200** *status=´En revisión´, update_at es una fecha en formato string y updated_by=9992* |
+| `PUT` /:id con status "Firmado" debería asignar signed_by_user_id y signed_at | PUT /api/incidentes/${incidenteId} | **200** *status* es *Firmado* *signed_at* es un string y * signed_by_user_id* es el usuario con **ID=9992** | **200** *status=´Firmado´, signed_at es una fecha en formato string y signed_by_user_id=9992* |
+| `PUT` /:id con status "Resuelto" hecho por técnico debería asignar finished_by y finished_at | PUT /api/incidentes/${incidenteId} | **200** *status* es *Resuelto*, *finished_at* es un string y *finished_by* es el usuario con **ID=10001** | **200** *status=´Resuelto´, finished_at es una fecha en formato string y finished_by=10001* |
+
 La documentación de las pruebas realizadas en Selenium para la entrega 3 son las siguientes:
 
 <details>
