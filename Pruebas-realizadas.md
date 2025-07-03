@@ -113,6 +113,9 @@ La documentación de las pruebas realizadas hasta la entrega 1 se encuentran:
 
 Hay nuevas pruebas unitarias, las cuales son las siguientes:
 
+<details>
+<summary>Pruebas nuevas y Pruebas modificadas</summary>
+
 ## Pruebas de robots
 
 Hay cambios en la suite, pero se eliminan los casos (**POST**) en que faltan `name` o `ID` y se compila en la prueba de que *falte un campo obligatorio*. Por otro lado, se separa el caso (**PUT**) en que se *actualiza un robot existente* a pruebas de actualizar `name` y `estado`; y un caso que falla si *estado entregado no es valido*
@@ -125,15 +128,51 @@ Hay cambios en la suite, pero se eliminan los casos (**POST**) en que faltan `na
 
 ## Pruebas de incidentes
 
+Nuevas pruebas relacionadas a incidentes
+
 | Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
 | --- | :---: | --- | --- |
 | `PUT` /:id debería asignar updated_by y updated_at al actualizar | PUT /api/incidentes/${incidenteId} | **200** *status* es *En revisión*, *update_at* es un string y *updated_by* es el usuario con **ID=9992** | **200** *status=´En revisión´, update_at es una fecha en formato string y updated_by=9992* |
 | `PUT` /:id con status "Firmado" debería asignar signed_by_user_id y signed_at | PUT /api/incidentes/${incidenteId} | **200** *status* es *Firmado* *signed_at* es un string y * signed_by_user_id* es el usuario con **ID=9992** | **200** *status=´Firmado´, signed_at es una fecha en formato string y signed_by_user_id=9992* |
 | `PUT` /:id con status "Resuelto" hecho por técnico debería asignar finished_by y finished_at | PUT /api/incidentes/${incidenteId} | **200** *status* es *Resuelto*, *finished_at* es un string y *finished_by* es el usuario con **ID=10001** | **200** *status=´Resuelto´, finished_at es una fecha en formato string y finished_by=10001* |
 
+## Pruebas de usuarios del Sistema
+
+11 nuevas pruebas unitarias de la API de usuarios
+
+| Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
+| --- | :---: | --- | --- |
+| `GET` / debería devolver lista de usuarios | GET /api/users | **200** y una lista de usuarios | **200** y la lista correctamente |
+| `GET` /:id debería devolver un usuario existente | GET /api/users/{usuario} | **200** y la información del usuario con **ID=9991** | **200** y toda la información del usuario |
+| `GET` /username/:username debería devolver usuario por username | GET /api/users/username/{nombre de usuario} | **200** y la información del usuario con **username=testuser1** | **200** e información parcial del usuario |
+| `GET` /username/:username debería devolver 404 si no existe | GET /api/users/username/{username inexistente en BD} | **404 Página No encontrada** | **404 Página No encontrada** |
+| `POST` / debería crear un nuevo usuario correctamente | POST /api/users (body con info de usuario) | **201 Creado** | **201 Creado** |
+| `POST` / debería fallar si falta username | POST /api/users (body con email y contraseña) | **400 Bad Request** | **400 Bad Request** |
+| `POST` / debería fallar si el username o email ya existen | POST /api/users (body con username ya usado) | **409 Conflict** | **409 Conflict** |
+| `PUT` /:id debería actualizar un usuario | PUT /api/users{ID} | **200** | **200** |
+| `PUT` /:id debería devolver 404 si no existe | PUT /api/users/{ID inexistente} | **404 Página No encontrada** | **404 Página No encontrada** |
+| `DELETE` /:id debería eliminar un usuario | DELETE /api/users/{ID} | **204 Sin Contenido** y se elimina el usuario en BD | **204 Sin Contenido** y se elimina correctamente |
+| `DELETE` /:id debería devolver 404 si el usuario no existe | DELETE /api/users/{ID inexistente} | **404 Página No encontrada** | **404 Página No encontrada** |
+
+## Pruebas de login
+
+5 nuevas pruebas unitarias de la API de login
+
+| Caso de prueba | Datos de entrada (método+ruta+body) | Resultado esperado | Resultado obtenido |
+| --- | :---: | --- | --- |
+| `POST` /login debería autenticar con credenciales válidas | POST /login (body: usuario y clave) | **200**, el *body* contiene el token y la información del *usuario* | **200** el *body* contiene toda la información |
+| `POST` /login debería fallar con contraseña incorrecta | POST /login (body: usuario y clave erronea) | **401 No autorizado** | **401 No autorizado** |
+| `POST` /login debería fallar con usuario no existente | POST /login (body: usuario erroneo y clave) | **401 No autorizado**  | **401 No autorizado**  |
+| `POST` /login debería fallar si faltan campos | POST /login (body: solo clave) | **400 Bad Request** | **400 Bad Request** |
+| `POST` /logout debería limpiar la cookie | POST /logout | **200** | **200** |
+
+</details>
+
 La documentación de las pruebas realizadas en Selenium para la entrega 3 son las siguientes:
 
 <details>
 <summary> Pruebas Selenium</summary>
+
+Se agregarán las pruebas próximamente, se pueden revisar en el [codigo](https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/cliente/test-ui/LogisticaGlobal.side)
 
 </details>
