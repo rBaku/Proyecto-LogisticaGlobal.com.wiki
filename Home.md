@@ -35,3 +35,5 @@ Diapositivas presentación Entrega 1 del Proyecto: https://github.com/rBaku/Proy
 Video Presentación Entrega 2 del Proyecto (no hay documento, se muestra el funcionamiento del proyecto y Jenkins): https://www.youtube.com/watch?v=qXa1yXSrKuY
 
 Diapositivas presentación Entrega 3 del Proyecto: https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/Presentaciones/Entrega3.pdf
+
+Video Presentación Entrega 3 del Proyecto: https://www.youtube.com/watch?v=6zdxV7ho8yU
