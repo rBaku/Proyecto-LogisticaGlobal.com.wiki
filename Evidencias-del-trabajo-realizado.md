@@ -26,6 +26,12 @@ Se integró junto a github distintas herramientas para el apoyo del equipo y la 
 
 <img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/tablero.PNG" alt="Tablero de priorizacion" width="550" height="300">
 
+El tablero con las tareas realizadas para la entrega 3 se encuentra en el siguiente [link](https://proyecto-inf331-grupo8.atlassian.net/jira/software/projects/KAN/boards/1). Es importante considerar que el campo de "Puntos de Historia" se puede observar dentro de la descripción de cada tarea, un Punto de Historia equivale a unas 6 horas de trabajo para desarrollar completamente la tarea.
+
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/tablero3.PNG" alt="Tablero entrega 3" width="500" height="400">
+
+<img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/tarea.PNG" alt="Tarea y PH" width="550" height="250">
+
 3. **Correo electrónico**: Para tener otro canal de información sobre los avances realizados por el equipo en Github, se configuró que los push realizados envíen un correo, lo que permite inmediatamente acceder al repositorio.
 
 <img src="https://github.com/rBaku/Proyecto-LogisticaGlobal.com/blob/main/imagenes/correo.PNG" alt="Correo" width="500" height="200">
